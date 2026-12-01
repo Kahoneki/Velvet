@@ -3,4 +3,7 @@
 bin/
 bin-int/
 
+*.slnx
+*.vcxproj
 *.user
+*.filters
