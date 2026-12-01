@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-  </Configurations>
-  <Project Path="Sandbox/Sandbox.vcxproj" Id="2e70dd06-3e41-4f81-b124-78723ea7bfd2" />
-  <Project Path="Velvet/Velvet.vcxproj" Id="bf5a94a0-05fd-4c7b-b131-b5773bb214b2" />
-</Solution>
